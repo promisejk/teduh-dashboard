@@ -1,0 +1,52 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+
+/*
+  DESIGN TOKENS
+  Copied from the portfolio site (portfolio-website/src/index.css) so both
+  projects look like one family. Every value inside @theme becomes:
+  1. a CSS variable, e.g. var(--color-blue)
+  2. a Tailwind class, e.g. bg-blue, text-blue, shadow-soft
+*/
+@theme {
+  /* Brand (same as portfolio) */
+  --color-blue: #3f64a9;
+  --color-navy-top: #3c5fa1;
+  --color-navy-mid: #2c4675;
+  --color-navy-bottom: #1b2b48;
+
+  /* Text and surfaces (same as portfolio) */
+  --color-ink: #1d1d1f;
+  --color-body: #6b737c;
+  --color-line: #e5e7eb;
+  --color-mist: #f5f6f8;
+
+  /* Dashboard only: chart greys, darkest to lightest */
+  --color-grey-1: #8e959d;
+  --color-grey-2: #adb3ba;
+  --color-grey-3: #c9cdd2;
+  --color-grey-4: #e1e4e7;
+
+  /* Dashboard only: heatmap scale, very light blue to royal blue */
+  --color-heat-0: #eef3fa;
+  --color-heat-1: #d3dff1;
+  --color-heat-2: #a9bfe2;
+  --color-heat-3: #7f9ed0;
+  --color-heat-4: #5a7fbd;
+  --color-heat-5: #3f64a9;
+
+  /* Dashboard only: the one accent, used only to flag Product & Promo */
+  --color-alert: #d9733b;
+
+  /* Type (same as portfolio): Helvetica on Apple devices, Inter elsewhere */
+  --font-sans: "Helvetica Neue", Helvetica, "Inter Variable", Inter, system-ui, sans-serif;
+
+  /* Shape and depth (same as portfolio) */
+  --radius-tile: 1rem;
+  --shadow-soft: 0 1px 2px rgb(16 24 40 / 0.04), 0 8px 24px rgb(16 24 40 / 0.06);
+  --shadow-lift: 0 2px 4px rgb(16 24 40 / 0.05), 0 16px 32px rgb(16 24 40 / 0.10);
+}
+
+body {
+  @apply bg-mist font-sans text-ink antialiased;
+}
