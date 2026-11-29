@@ -5,3 +5,8 @@ dist
 *.local
 .env
 .env.*
+
+# Private working notes, kept on this laptop only
+CLAUDE.md
+KICKOFF.md
+docs/
